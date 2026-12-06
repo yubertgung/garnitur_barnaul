@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Кухни и шкафы на заказ в Барнауле</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --graphite:#2A2C2E; --graphite2:#35383B; --oak:#B8864F; --walnut:#6B4630; --beige:#E9DCC6;
+  --bg:#F6F0E6; --surface:#FFFFFF; --text:#2A2C2E; --muted:#6D675E; --line:#DDD1BD;
+  --serif:"Lora",Georgia,serif; --sans:"Onest",system-ui,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#1F2123;--surface:#2A2C2E;--text:#F1E9DB;--muted:#B3AA9B;--line:#42454A;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#1F2123;--surface:#2A2C2E;--text:#F1E9DB;--muted:#B3AA9B;--line:#42454A;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--oak);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+h2{font-size:clamp(30px,4vw,44px);max-width:18ch}
+.lead{color:var(--muted);max-width:56ch;margin-top:16px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;border:0;font:500 17px var(--sans);text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.btn-oak{background:var(--oak);color:#1d1a16}
+.btn-oak:hover{background:#cb9a62}
+.btn-line{border:1.5px solid currentColor;background:transparent}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+
+/* hero */
+.hero{background:var(--graphite);color:#F4ECDD;padding:0}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;min-height:min(86vh,760px);padding-top:56px;padding-bottom:56px}
+.brand{font:600 20px var(--serif);display:flex;align-items:center;gap:10px;margin-bottom:56px}
+.brand i{width:14px;height:14px;background:var(--oak);display:inline-block;border-radius:2px}
+.hero h1{font-size:clamp(38px,5.6vw,66px);letter-spacing:-.01em}
+.hero .sub{margin-top:24px;font-size:19px;color:#CFC5B4;max-width:34ch}
+.hero .cta{margin-top:36px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* wood illustration */
+.wood{background:
+  repeating-linear-gradient(92deg,rgba(0,0,0,.05) 0 2px,transparent 2px 9px),
+  linear-gradient(135deg,#C99A62,#A9763F)}
+.wood.dark{background:
+  repeating-linear-gradient(92deg,rgba(0,0,0,.1) 0 2px,transparent 2px 10px),
+  linear-gradient(135deg,#7C543A,#5A3A27)}
+.hero-photo{aspect-ratio:4/5;background:var(--graphite2);border:2px dashed #5a5e63;border-radius:14px;display:grid;place-items:center;text-align:center;padding:24px;font:500 22px var(--serif);color:#CFC5B4}
+
+/* portfolio */
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.tabs{display:flex;gap:8px}
+.tabs button{font:500 15px var(--sans);padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--text);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--graphite);color:#F4ECDD;border-color:var(--graphite)}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:14px}
+.work{position:relative;border-radius:12px;overflow:hidden;display:flex;align-items:flex-end;color:#fff;min-height:0}
+.work:nth-child(1){grid-column:span 3;grid-row:span 3}
+.work:nth-child(2){grid-column:span 3;grid-row:span 2}
+.work:nth-child(3){grid-column:span 3;grid-row:span 1}
+.work:nth-child(4){grid-column:span 2;grid-row:span 2}
+.work:nth-child(5){grid-column:span 2;grid-row:span 2}
+.work:nth-child(6){grid-column:span 2;grid-row:span 2}
+.work.g{background:linear-gradient(135deg,#4a4e52,#2f3235)}
+.work.b{background:linear-gradient(135deg,#e2d4bb,#c8b79a);color:var(--graphite)}
+.work .cap{padding:16px 18px;background:linear-gradient(transparent,rgba(0,0,0,.55));width:100%;font-size:15px;color:#fff}
+.work.b .cap{background:linear-gradient(transparent,rgba(255,255,255,.55));color:var(--graphite)}
+.work .cap b{display:block;font:600 17px var(--serif)}
+.work .ph{position:absolute;top:14px;left:14px;font-size:13px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,.35);color:#fff}
+.work.hide{display:none}
+.note{margin-top:20px;color:var(--muted);font-size:14px}
+
+/* advantages */
+.adv{background:var(--beige);color:#2A2C2E}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .adv{background:#26282A;color:var(--text)}}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:48px}
+.col{border-top:3px solid var(--oak);padding-top:22px}
+.col h3{font-size:24px;margin-bottom:10px}
+.col p{color:inherit;opacity:.78}
+
+/* steps */
+.steps{background:var(--graphite);color:#F4ECDD}
+.steps h2{max-width:20ch}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;counter-reset:s;position:relative}
+.flow::before{content:"";position:absolute;left:0;right:0;top:22px;height:2px;background:#4a4d51}
+.step{position:relative;padding-right:24px}
+.step .n{width:46px;height:46px;border-radius:50%;background:var(--oak);color:#1d1a16;font:600 19px var(--serif);display:grid;place-items:center;position:relative;margin-bottom:22px}
+.step h3{font-size:22px;margin-bottom:8px}
+.step p{color:#BDB3A2;font-size:16px}
+
+/* contact */
+.contact .box{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.msgr{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.wa{background:#25D366;color:#0c2a17}.wa:hover{background:#3be077}
+.tg{background:#2AABEE;color:#06222f}.tg:hover{background:#4dbcf3}
+form{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:32px;display:grid;gap:18px}
+label{display:grid;gap:6px;font-size:15px;font-weight:500}
+input,select,textarea{font:400 17px var(--sans);padding:14px 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--text);width:100%}
+form .btn{justify-content:center}
+.ok{display:none;color:var(--muted);font-size:15px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:none;gap:10px;z-index:5}
+.float a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font:600 15px var(--sans);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+
+@media (max-width:900px){
+  section{padding:64px 0}
+  .hero .wrap{grid-template-columns:1fr;min-height:0;gap:40px}
+  .brand{margin-bottom:32px}
+  .hero-photo{max-width:460px}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+  .work,.work:nth-child(n){grid-column:span 1;grid-row:span 1}
+  .work:nth-child(1){grid-column:span 2;grid-row:span 2}
+  .cols{grid-template-columns:1fr;gap:32px}
+  .flow{grid-template-columns:1fr;gap:32px}
+  .flow::before{left:22px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .step{display:grid;grid-template-columns:46px 1fr;column-gap:20px;padding-right:0}
+  .step .n{grid-row:span 2;margin:0}
+  .contact .box{grid-template-columns:1fr;gap:36px}
+  .float{display:flex}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="brand"><i></i>Название мастерской</div>
+      <h1>Кухни и шкафы на заказ в Барнауле</h1>
+      <p class="sub">Собственное производство. Цены на 20–40% ниже салонов. Гарантия 2 года</p>
+      <div class="cta">
+        <a class="btn btn-oak" href="#contact">Рассчитать стоимость</a>
+        <a class="btn btn-line" href="#portfolio">Смотреть работы</a>
+      </div>
+    </div>
+    <div class="hero-photo" role="img" aria-label="Место для фото">Здесь будет фото</div>
+  </div>
+</header>
+
+<section id="portfolio">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Наши работы</h2>
+        <p class="lead">Каждый проект делаем под размеры и привычки семьи. Вот несколько последних.</p>
+      </div>
+      <div class="tabs" role="group" aria-label="Фильтр работ">
+        <button aria-pressed="true" data-f="all">Все</button>
+        <button aria-pressed="false" data-f="k">Кухни</button>
+        <button aria-pressed="false" data-f="s">Шкафы</button>
+      </div>
+    </div>
+    <div class="gallery" id="gallery">
+      <!-- Замените .work на <img src="..."> внутри блока, оставив подпись -->
+      <figure class="work wood dark" data-t="k" style="margin:0"><span class="ph">Место для фото</span><figcaption class="cap"><b>Кухня в тёмном дереве</b>Сталинка, 9 м²</figcaption></figure>
+      <figure class="work b" data-t="s" style="margin:0"><span class="ph">Место для фото</span><figcaption class="cap"><b>Шкаф-купе в прихожую</b>Светлый шпон, подсветка</figcaption></figure>
+      <figure class="work g" data-t="k" style="margin:0"><span class="ph">Место для фото</span><figcaption class="cap"><b>Графитовая кухня</b>Остров, 12 м²</figcaption></figure>
+      <figure class="work wood" data-t="s" style="margin:0"><span class="ph">Место для фото</span><figcaption class="cap"><b>Гардеробная</b>Спальня, 6 м²</figcaption></figure>
+      <figure class="work b" data-t="k" style="margin:0"><span class="ph">Место для фото</span><figcaption class="cap"><b>Кухня-гостиная</b>Встроенная техника</figcaption></figure>
+      <figure class="work g" data-t="s" style="margin:0"><span class="ph">Место для фото</span><figcaption class="cap"><b>Встроенный шкаф</b>Под потолок, ниша</figcaption></figure>
+    </div>
+    <p class="note">Подписи и размеры карточек можно менять, когда добавите настоящие фотографии.</p>
+  </div>
+</section>
+
+<section class="adv">
+  <div class="wrap">
+    <h2>Почему заказывают у нас</h2>
+    <div class="cols">
+      <div class="col"><h3>Своё производство</h3><p>Делаем мебель в собственном цеху, без посредников и наценок салона. Поэтому цена ниже, а сроки понятнее.</p></div>
+      <div class="col"><h3>Бесплатный замер и проект</h3><p>Мастер приедет, снимет размеры и нарисует проект с учётом вашей техники и привычек. Вы увидите кухню до начала работы.</p></div>
+      <div class="col"><h3>Работа по договору</h3><p>Фиксируем цену, сроки и материалы в договоре. На всю мебель действует гарантия 2 года.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <h2>Как мы работаем</h2>
+    <div class="flow">
+      <div class="step"><div class="n">1</div><h3>Замер</h3><p>Приезжаем бесплатно, измеряем помещение и обсуждаем, как вы им пользуетесь.</p></div>
+      <div class="step"><div class="n">2</div><h3>Проект</h3><p>Рисуем планировку и подбираем материалы. Согласовываем цену и подписываем договор.</p></div>
+      <div class="step"><div class="n">3</div><h3>Производство</h3><p>Изготавливаем мебель в своём цеху и контролируем каждую деталь.</p></div>
+      <div class="step"><div class="n">4</div><h3>Монтаж</h3><p>Привозим, собираем и устанавливаем. Убираем за собой и сдаём работу.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap box">
+    <div>
+      <h2>Рассчитаем стоимость за день</h2>
+      <p class="lead">Напишите размеры или пришлите фото кухни. Ответим в мессенджере и назовём примерную цену.</p>
+      <div class="msgr">
+        <a class="btn wa" id="wa" href="https://wa.me/79000000000" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn tg" id="tg" href="https://t.me/username" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+    <form id="form">
+      <label>Имя<input name="name" autocomplete="name" required></label>
+      <label>Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+7" required></label>
+      <label>Что нужно сделать
+        <select name="type"><option>Кухня</option><option>Шкаф или гардеробная</option><option>Другое</option></select>
+      </label>
+      <label>Комментарий<textarea name="msg" rows="3" placeholder="Размеры, пожелания, срок"></textarea></label>
+      <button class="btn btn-oak" type="submit">Отправить заявку</button>
+      <p class="ok" id="ok" role="status">Открываем WhatsApp с вашей заявкой. Если он не открылся, нажмите кнопку WhatsApp выше.</p>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap">Барнаул. Кухни и встроенные шкафы на заказ.</div></footer>
+
+<div class="float" aria-label="Связаться">
+  <a href="https://wa.me/79000000000" class="wa" aria-label="WhatsApp">WA</a>
+  <a href="https://t.me/username" class="tg" aria-label="Telegram">TG</a>
+</div>
+
+<script>
+// Укажите свои контакты здесь: номер в формате 79001234567 и ник в Telegram без @
+var WA_NUMBER="79000000000", TG_USER="username";
+document.querySelectorAll('a[href^="https://wa.me"]').forEach(function(a){a.href="https://wa.me/"+WA_NUMBER});
+document.querySelectorAll('a[href^="https://t.me"]').forEach(function(a){a.href="https://t.me/"+TG_USER});
+
+document.querySelectorAll('.tabs button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    var f=b.dataset.f;
+    document.querySelectorAll('.work').forEach(function(w){w.classList.toggle('hide',f!=='all'&&w.dataset.t!==f)});
+  });
+});
+
+document.getElementById('form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var d=new FormData(e.target);
+  var t="Здравствуйте! Хочу рассчитать стоимость.\nЧто: "+d.get('type')+"\nИмя: "+d.get('name')+"\nТелефон: "+d.get('phone')+"\nКомментарий: "+(d.get('msg')||"-");
+  document.getElementById('ok').style.display='block';
+  window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(t),"_blank","noopener");
+});
+</script>
+</body>
+</html>

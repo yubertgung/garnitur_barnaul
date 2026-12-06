@@ -1,0 +1,1 @@
+# garnitur_barnaul
